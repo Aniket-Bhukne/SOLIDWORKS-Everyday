@@ -1,0 +1,23 @@
+Day 5 : Designing a simple part and feature
+
+All dimensions are in mm
+
+Objective:
+To design a part using SOLIDWORKS. 
+
+Specifications:
+Final design should be of mass 300.19 grams after applying galvanized steel 
+
+Concepts Learned:
+Extrude base
+Extruded cut 
+Smart dimensions
+linear sketch patter
+
+
+Challenges Faced:
+Im getting difference of 4.18 gram between refrence image and my design, 
+I tried multiple times nut still the results are same. Im not sure if im doinging something wrong or the refrence image is wrong
+
+Software:
+SOLIDWORKS
